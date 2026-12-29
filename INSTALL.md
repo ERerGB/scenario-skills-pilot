@@ -94,6 +94,11 @@ One look held across every asset, checked before it ships. 20 skills.
 npx skills add scenario-labs/skills --skill scenario scenario-moderation scenario-report scenario-consistency scenario-identity-library scenario-quality-gate scenario-asset-analysis scenario-model-training scenario-image scenario-image-editing scenario-sprite-animation scenario-video scenario-refine-loop scenario-seedream scenario-gemini-image scenario-comic-creator scenario-mangaka scenario-multi-reference scenario-text-overlay scenario-storyboards
 ```
 
+For a focused manga workflow, select `scenario-mangaka` together with its parent,
+`scenario-comic-creator`. Selecting one skill does not install its siblings. The command above also
+includes `scenario` for connection and `scenario-text-overlay` for exact lettering; select other
+siblings according to the task.
+
 ### Sound Designer
 
 Music, voice, and effects that fit the picture. 16 skills.
