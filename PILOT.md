@@ -23,4 +23,12 @@ Observed 2026-12-29: A installed 1 skill and 6 files; B and C each installed 4 s
 
 For an explicitly reviewed two-strip manga **planning-only** task, SkillTrace's experimental Collection graph verified `scenario-comic-creator` before `scenario-mangaka`; connection and exact-text overlay remain conditional for production. An intentionally incomplete parent review returned `review_required` with no verification order. The four installed skills are an explicit pilot candidate set, not a universal production closure. Additional siblings depend on task and no hosted Scenario MCP or paid image generation was used.
 
-**Limits:** source, install, and file-byte evidence are not proof of native Agent reading or model quality. A local macOS Codex test could not read the skill files because of its sandbox, and the cloud CLI could not start its task. Native runtime evidence remains separate; this mirror is not a release. No upstream pull request is submitted by this pilot.
+## Native Agent proof (separate from installation)
+
+A second Linux recipient used native Codex CLI 0.170.0 with the same ordinary planning brief, requested model gpt-6.2-astra and effort high, and ephemeral sessions. Upstream root-only A and mirror-installed B were byte-matched to the prior native installations. Both Agent turns completed without Scenario MCP or paid asset generation.
+
+- A: read the manga root and three reference files; the final plan correctly reported the missing comic creator/lettering/connection skills.
+- B: read the manga root, the comic creator and Scenario connection roots, and the same three manga reference files. All six read outputs matched their installed files byte-for-byte. Text overlay was installed but **not read** in this planning task. The plan explicitly used the parent lettering proof gate.
+- Both plans ordered the right strip first, used the 2% printed page lettering floor and required manual cell renumbering and cold reading. This is one task with one turn per arm; it demonstrates actual reading and installation boundary, **not a general quality advantage**, semantic closure, backend-model attestation, or full production success.
+
+[Native read receipt with SHA-256 comparisons](pilot-native-read-receipt.json). Prior cloud startup and macOS file reads failed due to those hosts' sandbox limitations; they are not successes. No upstream PR or official release is submitted by this pilot.
