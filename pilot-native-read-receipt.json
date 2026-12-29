@@ -1,0 +1,128 @@
+{
+  "A": {
+    "source": "scenario-labs/skills",
+    "commit": "e179d186aefa3ea463ab2a36f6dea373b73c01d3",
+    "native_cli": "codex 0.170.0",
+    "requested_model": "gpt-6.2-astra",
+    "requested_effort": "high",
+    "terminal": "turn.completed",
+    "usage": {
+      "input_tokens": 57463,
+      "cached_input_tokens": 48352,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1168,
+      "reasoning_output_tokens": 259
+    },
+    "reads": [
+      {
+        "path": ".agents/skills/scenario-mangaka/SKILL.md",
+        "exit_code": 0,
+        "stdout_sha256": "ace443cfbae97334874b090430431997d8dce683e833d1499d9ee67541d1909c",
+        "file_sha256": "ace443cfbae97334874b090430431997d8dce683e833d1499d9ee67541d1909c",
+        "matches": true
+      },
+      {
+        "path": ".agents/skills/scenario-mangaka/references/manga-checks.md",
+        "exit_code": 0,
+        "stdout_sha256": "dab1dc91a627290093743b99dbe20f59cefdb6b6f3e7f0d2483e875fa115554f",
+        "file_sha256": "dab1dc91a627290093743b99dbe20f59cefdb6b6f3e7f0d2483e875fa115554f",
+        "matches": true
+      },
+      {
+        "path": ".agents/skills/scenario-mangaka/references/four-koma.md",
+        "exit_code": 0,
+        "stdout_sha256": "63a848379ac4d1f34203d2b292d2dd062b330170488fd1cdced88670203cc9e4",
+        "file_sha256": "63a848379ac4d1f34203d2b292d2dd062b330170488fd1cdced88670203cc9e4",
+        "matches": true
+      },
+      {
+        "path": ".agents/skills/scenario-mangaka/references/lettering-and-sfx.md",
+        "exit_code": 0,
+        "stdout_sha256": "ff665af51a90a490f929b967b5b065278a65dd008e7b5bbaf79a5fee5b17d018",
+        "file_sha256": "ff665af51a90a490f929b967b5b065278a65dd008e7b5bbaf79a5fee5b17d018",
+        "matches": true
+      }
+    ],
+    "final_answer_sha256": "868946c1e29a84d5b2f7f6101709ffd10d1aad80323606dcc6f00c1e31983f84",
+    "observed_plan": {
+      "right_strip_first": true,
+      "lettering_floor_2_percent_page_height": true,
+      "manual_cell_order": true,
+      "cold_reader_review": true,
+      "production_not_executed": true,
+      "missing_companion_skills_reported": true,
+      "exact_text_mode_proof_gate_explicit": false
+    },
+    "model_identity_note": "Requested model and effort; backend identity not independently attested."
+  },
+  "B": {
+    "source": "ERerGB/scenario-skills-pilot",
+    "commit": "e179d186aefa3ea463ab2a36f6dea373b73c01d3",
+    "native_cli": "codex 0.170.0",
+    "requested_model": "gpt-6.2-astra",
+    "requested_effort": "high",
+    "terminal": "turn.completed",
+    "usage": {
+      "input_tokens": 74045,
+      "cached_input_tokens": 57262,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1475,
+      "reasoning_output_tokens": 430
+    },
+    "reads": [
+      {
+        "path": ".agents/skills/scenario-comic-creator/SKILL.md",
+        "exit_code": 0,
+        "stdout_sha256": "6debb33fe3381dd4c3656371332f9d070427569b737a4c7ea454ee3ef0f31d52",
+        "file_sha256": "6debb33fe3381dd4c3656371332f9d070427569b737a4c7ea454ee3ef0f31d52",
+        "matches": true
+      },
+      {
+        "path": ".agents/skills/scenario/SKILL.md",
+        "exit_code": 0,
+        "stdout_sha256": "527e044e4030f2ecebc6e57a1ac9468a910a7a6e56f95b9740896b1bba125954",
+        "file_sha256": "527e044e4030f2ecebc6e57a1ac9468a910a7a6e56f95b9740896b1bba125954",
+        "matches": true
+      },
+      {
+        "path": ".agents/skills/scenario-mangaka/SKILL.md",
+        "exit_code": 0,
+        "stdout_sha256": "ace443cfbae97334874b090430431997d8dce683e833d1499d9ee67541d1909c",
+        "file_sha256": "ace443cfbae97334874b090430431997d8dce683e833d1499d9ee67541d1909c",
+        "matches": true
+      },
+      {
+        "path": ".agents/skills/scenario-mangaka/references/manga-checks.md",
+        "exit_code": 0,
+        "stdout_sha256": "dab1dc91a627290093743b99dbe20f59cefdb6b6f3e7f0d2483e875fa115554f",
+        "file_sha256": "dab1dc91a627290093743b99dbe20f59cefdb6b6f3e7f0d2483e875fa115554f",
+        "matches": true
+      },
+      {
+        "path": ".agents/skills/scenario-mangaka/references/lettering-and-sfx.md",
+        "exit_code": 0,
+        "stdout_sha256": "ff665af51a90a490f929b967b5b065278a65dd008e7b5bbaf79a5fee5b17d018",
+        "file_sha256": "ff665af51a90a490f929b967b5b065278a65dd008e7b5bbaf79a5fee5b17d018",
+        "matches": true
+      },
+      {
+        "path": ".agents/skills/scenario-mangaka/references/four-koma.md",
+        "exit_code": 0,
+        "stdout_sha256": "63a848379ac4d1f34203d2b292d2dd062b330170488fd1cdced88670203cc9e4",
+        "file_sha256": "63a848379ac4d1f34203d2b292d2dd062b330170488fd1cdced88670203cc9e4",
+        "matches": true
+      }
+    ],
+    "final_answer_sha256": "24408fd7f7d46f50ee1d13a4287e63ee1a78645eeb7268ac6c965c899e47cb6d",
+    "observed_plan": {
+      "right_strip_first": true,
+      "lettering_floor_2_percent_page_height": true,
+      "manual_cell_order": true,
+      "cold_reader_review": true,
+      "production_not_executed": true,
+      "missing_companion_skills_reported": false,
+      "exact_text_mode_proof_gate_explicit": true
+    },
+    "model_identity_note": "Requested model and effort; backend identity not independently attested."
+  }
+}
